@@ -20,7 +20,7 @@
     "update": "npm run pull && npm ci --omit=dev && pm2 restart suricata-abuseipdb"
   },
   "dependencies": {
-    "@logdna/tail-file": "^4.0.2",
+    "@logdna/tail-file": "^5.0.2",
     "axios": "^1.21.1",
     "cron": "^4.4.0",
     "csv-parse": "^7.0.3",

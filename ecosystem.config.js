@@ -16,9 +16,8 @@ module.exports = {
 		kill_timeout: 120000,
 		autorestart: true,
 		max_restarts: 10,
-		min_uptime: 20000,
+		min_uptime: 30000,
 		restart_delay: 5000,
-		exp_backoff_restart_delay: 3000,
 
 		// Environment variables configuration
 		env: {
