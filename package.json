@@ -2,7 +2,7 @@
   "name": "suricata-to-abuseipdb",
   "version": "0.9.3",
   "private": true,
-  "homepage": "https://github.com/sefinek/Suricata-To-AbuseIPDB#readme",
+  "homepage": "https://github.com/sefinek/Suricata-To-AbuseIPDB",
   "bugs": {
     "url": "https://github.com/sefinek/Suricata-To-AbuseIPDB/issues"
   },
